@@ -16,7 +16,7 @@ Disponibilizar um WEB Service com API's REST capaz de simular uma loja virtual c
 ## *Deploy*
 A aplicação está disponível para ser testada no Heroku através do link abaixo que corresponde a documentação dinâmica do Swagger. 
 
-[Link Heroku](https://brasilprevloja.herokuapp.com/swagger-ui.html)
+[Link Heroku](https://brasilprevloja.herokuapp.com/)
 
 ## *Segurança*
 
