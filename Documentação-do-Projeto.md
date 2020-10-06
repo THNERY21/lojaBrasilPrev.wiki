@@ -16,7 +16,7 @@ Disponibilizar um WEB Service com API's REST capaz de simular uma loja virtual c
 ## *Deploy*
 A aplicação está disponível para ser testada no Heroku através do link. 
 
-[Link Heroku](https://brasilprevloja.herokuapp.com/)
+[Link LojaBrasilPrev](https://brasilprevloja.herokuapp.com/)
 
 ## *Segurança*
 
