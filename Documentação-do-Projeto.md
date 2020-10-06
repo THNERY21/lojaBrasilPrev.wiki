@@ -37,7 +37,7 @@ Para executar uma API é necessário capturar o token de acesso, para fazer isso
 ```
 {
    "user": "administrador",
-   "password": "admin123"
+   "password": "teste123"
 
 }
 ```
