@@ -14,7 +14,7 @@ Disponibilizar um WEB Service com API's REST capaz de simular uma loja virtual c
 * JUnit + SpringTest
 
 ## *Deploy*
-A aplicação está disponível para ser testada no Heroku através do link abaixo que corresponde a documentação dinâmica do Swagger. 
+A aplicação está disponível para ser testada no Heroku através do link. 
 
 [Link Heroku](https://brasilprevloja.herokuapp.com/)
 
