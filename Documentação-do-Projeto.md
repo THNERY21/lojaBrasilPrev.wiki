@@ -20,19 +20,19 @@ A aplicação está disponível para ser testada no Heroku através do link.
 
 ## *Segurança*
 
-As APIs disponíveis para consumo necessitam de um token para ser executadas. Este token é gerado através da autenticação do usuário cadastrado que pode possuir dois tipos de perfis, "ROLE_USER" e/ou "ROLE_ADMINISTRATOR". Para entender melhor os níveis de segurança da aplicação observe a seguir:
+As APIs disponíveis para consumo necessitam de um token para serem executadas. Este token é gerado através da autenticação do usuário cadastrado que pode possuir dois tipos de perfis, "ROLE_USER" e/ou "ROLE_ADMINISTRATOR". Para entender melhor os níveis de segurança da aplicação observe a seguir:
 
 ### Níveis de segurança 
 
 * ROLE_USER 
-   * O usuário poderá realizar todas os consumos exceto as API's de administração de Usuário;
+   * O cliente poderá realizar todos os consumos exceto as API's de administração de Usuário;
 * ROLE_ADMINISTRATOR O usuário poderá executar qualquer uma das API's;
 
 ### **Como executar seguindo os critérios de segurança ?**
 
 Para executar uma API é necessário capturar o token de acesso, para fazer isso siga os passos a seguir. 
 
-1. Execute a API https://brasilprevloja.herokuapp.com/auth utilizando o usuário cadastrado default administrador\admin123, observe baixo o json utilizado no body da requisiçao. 
+1. Execute a API https://brasilprevloja.herokuapp.com/auth utilizando o usuário cadastrado default administrador\admin123, observe baixo o json utilizado no body da requisição. 
 
 ```
 {
